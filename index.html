@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Функциональный калькулятор | TypeScript + FP</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="calculator">
+  <div class="display">
+    <div class="display-expression" id="exprPreview"></div>
+    <div class="display-current" id="displayValue">0</div>
+  </div>
+  <div class="buttons">
+    <!-- 1-й ряд -->
+    <button class="btn-clear" data-action="clear">C</button>
+    <button class="btn-sqrt" data-action="sqrt">√</button>
+    <button class="btn-op" data-action="op" data-op="%">%</button>
+    <button class="btn-op" data-action="op" data-op="/">÷</button>
+
+    <!-- 2-й ряд -->
+    <button class="btn-number" data-digit="7">7</button>
+    <button class="btn-number" data-digit="8">8</button>
+    <button class="btn-number" data-digit="9">9</button>
+    <button class="btn-op" data-action="op" data-op="*">×</button>
+
+    <!-- 3-й ряд -->
+    <button class="btn-number" data-digit="4">4</button>
+    <button class="btn-number" data-digit="5">5</button>
+    <button class="btn-number" data-digit="6">6</button>
+    <button class="btn-op" data-action="op" data-op="-">−</button>
+
+    <!-- 4-й ряд -->
+    <button class="btn-number" data-digit="1">1</button>
+    <button class="btn-number" data-digit="2">2</button>
+    <button class="btn-number" data-digit="3">3</button>
+    <button class="btn-op" data-action="op" data-op="+">+</button>
+
+    <!-- 5-й ряд -->
+    <button class="btn-number btn-zero" data-digit="0">0</button>
+    <button class="btn-number" data-digit=".">.</button>
+    <button class="btn-op" data-action="op" data-op="^">xʸ</button>
+    <button class="btn-equals" data-action="equals">=</button>
+  </div>
+  <footer>чистые функции | иммутабельность | HOF</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
